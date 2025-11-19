@@ -1,0 +1,29 @@
+:root {
+  --primary:#007bff;
+  --light:#f5f9ff;
+  --dark:#002b5b;
+}
+body {margin:0;font-family:'Segoe UI',sans-serif;background:var(--light);color:#333;}
+.container {max-width:1000px;margin:auto;padding:0 20px;}
+
+.navbar {background:var(--dark);color:#fff;padding:12px 0;}
+.navbar .container {display:flex;align-items:center;justify-content:space-between;}
+.logo {font-weight:700;font-size:20px;}
+.logo span {color:var(--primary);}
+nav a {color:#fff;text-decoration:none;margin-left:16px;font-size:14px;}
+nav .btn {background:var(--primary);padding:6px 14px;border-radius:4px;}
+
+.hero {text-align:center;padding:50px 20px;background:#fff;}
+.hero h1 {color:var(--dark);}
+.hero p {color:#555;}
+
+.quickbuy {background:#fff;padding:20px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.tabs {display:flex;justify-content:space-around;border-bottom:2px solid var(--light);margin-bottom:15px;}
+.tab {flex:1;padding:10px;border:none;background:none;cursor:pointer;font-weight:600;color:#555;}
+.tab.active {border-bottom:3px solid var(--primary);color:var(--primary);}
+.buyform {display:none;grid-template-columns:1fr 1fr;gap:12px;}
+.buyform.active {display:grid;}
+label {display:flex;flex-direction:column;font-size:14px;color:#555;}
+input,select {padding:10px;border:1px solid #ccc;border-radius:6px;margin-top:5px;}
+.btn-primary {grid-column:span 2;background:var(--primary);color:#fff;border:none;padding:10px;border-radius:6px;font-weight:600;cursor:pointer;}
+.footer {text-align:center;padding:20px;color:#666;margin-top:30px;}

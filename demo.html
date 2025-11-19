@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fabulous Data Hub | Buy Data, Airtime & Bills</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Fabulous <span>Data Hub</span></div>
+      <nav>
+        <a href="#data">Data</a>
+        <a href="#airtime">Airtime</a>
+        <a href="#tv">Cable TV</a>
+        <a href="#electricity">Electricity</a>
+        <a href="login.html" class="btn">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Instant Data & Bill Payments</h1>
+      <p>Buy data, airtime, pay TV and electricity bills easily.</p>
+    </div>
+  </section>
+
+  <!-- Quick Buy Tabs -->
+  <section class="quickbuy container">
+    <div class="tabs">
+      <button class="tab active" data-target="dataForm">Data</button>
+      <button class="tab" data-target="airtimeForm">Airtime</button>
+      <button class="tab" data-target="tvForm">Cable TV</button>
+      <button class="tab" data-target="electricityForm">Electricity</button>
+    </div>
+
+    <!-- Data Form -->
+    <form id="dataForm" class="buyform active">
+      <label>Network
+        <select>
+          <option>MTN</option><option>Airtel</option><option>Glo</option><option>9mobile</option>
+        </select>
+      </label>
+      <label>Phone Number
+        <input type="text" placeholder="08123456789">
+      </label>
+      <label>Data Plan
+        <select>
+          <option>500 MB – ₦150</option>
+          <option>1 GB – ₦270</option>
+          <option>2 GB – ₦500</option>
+        </select>
+      </label>
+      <button type="submit" class="btn-primary">Buy Data</button>
+    </form>
+
+    <!-- Airtime Form -->
+    <form id="airtimeForm" class="buyform">
+      <label>Network
+        <select><option>MTN</option><option>Airtel</option><option>Glo</option><option>9mobile</option></select>
+      </label>
+      <label>Phone Number
+        <input type="text" placeholder="08123456789">
+      </label>
+      <label>Amount
+        <input type="number" placeholder="₦100">
+      </label>
+      <button type="submit" class="btn-primary">Buy Airtime</button>
+    </form>
+
+    <!-- Cable TV Form -->
+    <form id="tvForm" class="buyform">
+      <label>Provider
+        <select><option>GOTV</option><option>DSTV</option><option>Startimes</option></select>
+      </label>
+      <label>Smart Card Number
+        <input type="text" placeholder="1234567890">
+      </label>
+      <label>Package
+        <select><option>Gotv Lite</option><option>Gotv Max</option></select>
+      </label>
+      <button type="submit" class="btn-primary">Pay TV Bill</button>
+    </form>
+
+    <!-- Electricity Form -->
+    <form id="electricityForm" class="buyform">
+      <label>Provider
+        <select><option>IBEDC</option><option>EKEDC</option><option>PHED</option></select>
+      </label>
+      <label>Meter Number
+        <input type="text" placeholder="1234567890">
+      </label>
+      <label>Amount
+        <input type="number" placeholder="₦1000">
+      </label>
+      <button type="submit" class="btn-primary">Pay Electricity Bill</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Fabulous Data Hub • WhatsApp 08162860630 • Ilorin</p>
+  </footer>
+
+  <script src="demo.js"></script>
+</body>
+</html>
